@@ -169,3 +169,10 @@
 @media(max-width:550px){#app .stats-v315{gap:8px}#app .stats-v315 .stat{padding:13px;min-height:100px}.action-state-filter{align-items:flex-start;flex-direction:column;gap:6px}}
 /* V3.16: prioridades y agenda */
 .priority-alta{background:#F5DDE3!important;color:#874B5C!important}.priority-media{background:#F7EDCD!important;color:#806724!important}.priority-baja{background:#E1EBDD!important;color:#4D6845!important}.priority-pill{display:inline-block;padding:5px 10px;border-radius:7px}.sort-header{background:none;border:0;font:inherit;color:inherit;cursor:pointer;padding:0;white-space:nowrap}.priority-alta.selected,.priority-media.selected,.priority-baja.selected{outline:2px solid #687653;outline-offset:1px}.action-icon.scheduled{background:#E1EBDD;color:#40502d}.project-info{grid-template-columns:repeat(4,minmax(0,1fr))}.cal-event.action{background:#E1EBDD;color:#4D6845}.cal-event.visit{background:#F7EDCD;color:#806724}.cal-event.meeting{background:#E1E8F3;color:#4D6385}.cal-event.survey{background:#EAE2F2;color:#735B8D}.cal-event.other{background:#EAE7E1;color:#6D665C}.cal-event.event-done{text-decoration:line-through;opacity:.65}.event-legend{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.event-legend .cal-event{width:auto;cursor:default}.cal-event[draggable]{cursor:grab}@media(max-width:800px){.project-info{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Compact priority column and individual option colors */
+.table-wrap th.priority-column,.table-wrap td.priority-column{width:1%;white-space:nowrap;padding-left:12px;padding-right:12px}
+.table-wrap td .priority-select{width:88px;min-width:0;max-width:88px;padding:7px 5px;font-size:14px}
+.priority-select option.priority-alta{background:#F5DDE3!important;color:#874B5C!important}
+.priority-select option.priority-media{background:#F7EDCD!important;color:#806724!important}
+.priority-select option.priority-baja{background:#E1EBDD!important;color:#4D6845!important}
